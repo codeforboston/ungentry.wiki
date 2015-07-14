@@ -17,22 +17,25 @@ This folder's path from root is `ungentry/geodata`.
 ## Adding new properties to the maps
 
 The program takes the file:
-./data_processing/ungentry/data/shp/in/2010/allcensusacsdata_2010boundaries.csv
+`./data_processing/ungentry/data/shp/in/2010/allcensusacsdata_2010boundaries.csv`
 It extract all properties for each tractid.
 
 Then it looks into file :
-./data_processing/ungentry/data/properties.csv
+`./data_processing/ungentry/data/properties.csv`
 
 This file contains a description of each property, used for the legend:
+```
 accepted                 ,unit,title
 "medianrent_00"		,   $,Avg. Rent
 "medianrent_10"		,   $,Avg. Rent
-
+```
 Just add the data you want to be combined for all boundaries.
 
 A third step looks to linked data to build Jenk classes for map color:
+```
 item1,item2,item3
 "medianrent_00","medianrent_90","medianrent_10"
+```
 
 Just add names of the properties to be linked, Jenks algorithm will build the data
 thanks to these 3 properties series;
@@ -42,9 +45,11 @@ thanks to these 3 properties series;
 This is not required if you only want to build maps data.
 Ant is required to build the jar. It will execute the build.xml file in base folder 
 If you want to modify java code, you can build the jar by following these instructions:
-From the folder ./data_processing/ungentry/ type:
+From the folder `./data_processing/ungentry/` type:
 
+```
 cd project
 ant
+```
 
-A new version of the jar will be generated at the base of ./data_processing/ungentry folder
+A new version of the jar will be generated at the base of `./data_processing/ungentry` folder

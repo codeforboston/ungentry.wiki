@@ -6,7 +6,8 @@ This project is a java one, it requires at least a JVM to run.
 
 To get started, `cd` into the folder `$ ./data_processing/ungentry/` in the command prompt.
 
-(Note: on a Mac, you may need to increase memory allocation with: `export _JAVA_OPTIONS='-Xmx6144m'`)
+(Note: on a Mac, you may need to increase memory allocation with: 
+`export _JAVA_OPTIONS='-Xmx6144m'`)
 
 At the command prompt type:  `$ java -jar ./ungentry-builder.jar`
 

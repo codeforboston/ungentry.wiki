@@ -3,7 +3,7 @@ If you have your code in a Github repository, there is a terrific feature that a
 ##Set up your repository
 
 First create the branch where your hosted project will live.  At the command line type:
- `$ git checkout -b ghpages`
+ `$ git checkout -b gh-pages`
 
 `gh-pages` is the branch that Github assigns a URL to, and this is where you will push your project to.
 

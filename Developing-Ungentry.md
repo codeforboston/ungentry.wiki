@@ -30,7 +30,7 @@ we use ["issues"](https://github.com/codeforboston/ungentry/issues) to track bug
 
 1. Navigate to the folder you'd like to copy the code to by using the `cd` command.
 
-2. Clone the repository (i.e. copy the code) from where it's hosted online. Do this by entering `git clone git@github.com:codeforboston/ungentry.git`
+2. Clone the repository (i.e. copy the code) from where it's hosted online. Do this by entering `$ git clone git@github.com:codeforboston/ungentry.git` at the command line.
 
 3. Open the folder you just downloaded using your favorite text editor. (We use [Sublime Text](http://www.sublimetext.com/).)
 

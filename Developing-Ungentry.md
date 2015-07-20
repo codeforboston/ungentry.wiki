@@ -10,6 +10,7 @@ We've collected some documentation on the pieces used in Ungentry at [Developmen
 
 ##Where to Jump in
 we use ["issues"](https://github.com/codeforboston/ungentry/issues) to track bugs and the different pieces we are working on, and to list tasks.  You can either click the link, or if you are used to a Trello type system, use Waffle.io's interface. Just click the badge below.
+[![Stories in Ready](https://badge.waffle.io/codeforboston/ungentry.png?label=ready&title=Ready)](http://waffle.io/codeforboston/ungentry)
 ## Running Ungentry locally
 ### Set up your computer
 

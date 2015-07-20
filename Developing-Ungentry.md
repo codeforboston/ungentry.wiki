@@ -36,7 +36,7 @@ we use ["issues"](https://github.com/codeforboston/ungentry/issues) to track bug
 
 ### Installing dependencies
 
-In order to build and test the project, you'll need to download software packages (they are defined in package.json). Thankfully, [Node](http://nodejs.org/) package manager (aka npm) does the hard work with a single command (if you don't have Node/npm installed, do it now via the download package, Homebrew or another option before proceeding):
+In order to build and test the project, you'll need to download software packages (they are defined in the file  `package.json`). Thankfully, [Node](http://nodejs.org/) package manager (aka npm) does the hard work with a single command (if you don't have Node/npm installed, do it now via the download package, Homebrew or another option before proceeding):
 
 * `cd` into your repo directory and run `npm install`.
 

@@ -45,11 +45,11 @@ In order to build and test the project, you'll need to download software package
 We have preconfigured an HTTP server for Ungentry using [Gulp](http://gulpjs.com/).  It serves your local site to the browser and also watches your files so that the browser will refresh every time you save.
 
 
-* Make sure you have Gulp installed globally: `npm install -g gulp`
+* Make sure you have Gulp installed globally: `$ npm install -g gulp`
 
-* At the command line, simply run `gulp`.
+* At the command line, simply run `$ gulp`.
 
-Once you've started Gulp, you should see Ungentry at [http://localhost:3000](http://localhost:8080)!
+Once you've started Gulp, you should see Ungentry at [http://localhost:3000](http://localhost:3000)!
 
 ### Add your data.
 

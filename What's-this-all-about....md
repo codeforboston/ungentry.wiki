@@ -18,4 +18,6 @@ With this data community groups have been able to understand their own areas of 
 
 ##What is your data use policy? Can I export the data?
 
-All data in our project is sourced from the US Census and American Community Survey.  It is freely available via those sources.  We took it a step further by collecting relevant subsets then analyzing and cleaning them.  Our compiled data is available via the Github repository for anyone who would like to access it.
+All data in our project is sourced from the [US Census and American Community Survey](http://www.census.gov/programs-surveys/acs/).  It is freely available via those sources.  We took it a step further by collecting relevant subsets then analyzing and cleaning them. 
+We normalized the 1990 and 2000 Census data to 2010 census tract boundaries using aerial weights interpolation methods provided by the [Longitudinal Tract Database](http://www.s4.brown.edu/us2010/Researcher/Bridging.htm). All dollar values are adjusted to 2013 constant dollars.
+Our compiled data is available via the Github repository for anyone who would like to access it.

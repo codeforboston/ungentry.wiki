@@ -23,7 +23,8 @@ we use ["issues"](https://github.com/codeforboston/ungentry/issues) to track bug
 
 ##### Windows
 
-- [Install Git for Windows](http://git-scm.com/book/en/Getting-Started-Installing-Git).
+1. Make sure the command-line tool Git is installed by entering `git --version` into Terminal. If the command returns a version number, you're all set. (If Git is not installed,
+[Install Git for Windows](http://git-scm.com/book/en/Getting-Started-Installing-Git)).
 
 
 ### Copy the code to your computer.

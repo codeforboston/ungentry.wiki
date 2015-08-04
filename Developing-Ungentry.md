@@ -23,7 +23,9 @@ we use ["issues"](https://github.com/codeforboston/ungentry/issues) to track bug
 
 ##### Windows
 
-1. Make sure the command-line tool Git is installed by entering `git --version` into Terminal. If the command returns a version number, you're all set. (If Git is not installed,
+1. Open the command prompt (click the start button, open the command prompt by typing `cmd` in the "search programs and files" box, and hitting enter.
+
+2. Make sure the command-line tool Git is installed by entering `git --version` into Terminal. If the command returns a version number, you're all set. (If Git is not installed,
 [Install Git for Windows](http://git-scm.com/book/en/Getting-Started-Installing-Git)).
 
 

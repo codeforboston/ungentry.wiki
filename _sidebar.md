@@ -1,6 +1,6 @@
 ####[Home](Home)
 ####[What's this all about...](What's this all about...)
-####[Developing Ungentry](Developing Ungentry)
+####[Getting Set Up](Getting Set Up)
 ####[Deployment](Deployment)
 ####[Data Generation](Data Generation)
 ####[Development Resources](Development Resources)

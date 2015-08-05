@@ -15,6 +15,7 @@ we use ["issues"](https://github.com/codeforboston/ungentry/issues) to track bug
 
 [![Stories in Ready](https://badge.waffle.io/codeforboston/ungentry.png?label=ready&title=Ready)](http://waffle.io/codeforboston/ungentry)
 ## Running Ungentry locally
+Whether you want to help build the original, or make your own version, you need to get a copy working on your computer.  The steps below will get you there.  It's a little bit of an involved process, but it doesn't take too long, and you only have to do it once. :)
 ### Set up your computer
 
 ##### Mac or Linux

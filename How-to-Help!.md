@@ -5,7 +5,9 @@ Thanks for helping build Ungentry!  It's built by volunteers, so it's people lik
 We've collected some documentation on the pieces used in Ungentry at [Development Resources](Development-Resources), so if you're unfamiliar with anything that's a good place to start.
 
 ##Where to Jump in
-we use ["issues"](https://github.com/codeforboston/ungentry/issues) to track bugs and the different pieces we are working on, and to list tasks.  You can either click the link, or if you are used to a Trello type system, use Waffle.io's interface. Just click the badge below.  Issues are assigned to "milestones" to rank the order they should be tackled in.  They sometimes have "labels" that provide extra information to direct you.
+There are lots of ways to help with this project.  It's really only limited by your imagination. Since it is an open source project, design changes, UI tweaks, data improvements/additions, code cleanup and new features are all welcome.  The only thing we ask is that you document your idea in the ["issues"](https://github.com/codeforboston/ungentry/issues) before working on it. That way discussion can take place and we avoid overlap.  
+
+Issues are used to track bugs, note the different pieces we are working on, and to list tasks.  To find the list, you can either click the link above, or if you are used to a Trello type system, use Waffle.io's interface. Just click the badge below.  Issues are assigned to "milestones" to rank the order they should be tackled in.  They sometimes have "labels" that categorize and provide extra information to direct you.
 
 [![Stories in Ready](https://badge.waffle.io/codeforboston/ungentry.png?label=ready&title=Ready)](http://waffle.io/codeforboston/ungentry)
 

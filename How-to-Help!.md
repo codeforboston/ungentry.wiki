@@ -39,4 +39,4 @@ There are instructions for both of those tasks on the Getting Started page under
 ## Best Practices to Follow While Coding
 1. Keep everything human-readable.
 2. Comment as much as possible.
-3. When working on new features, create a new branch on Github.  When it is complete, merge it back into the master branch.
+3. When working on new features, create a new branch on Github.  When it is complete, generate a pull request to merge it back into the master branch.
